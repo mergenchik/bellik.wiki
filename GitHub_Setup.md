@@ -1,3 +1,13 @@
+---
+title: GitHub Setup
+intro: Small manual to start your repository on GitHub for your project.
+versions:
+  fpt: '*'
+  ghes: '*'
+  ghae: '*'
+  ghec: '*'
+---
+
 First we create a repository in GitHub. If you do not have account please create one.
 
 {% tip %}
